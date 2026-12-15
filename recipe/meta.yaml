@@ -1,5 +1,5 @@
 {% set name = "postgrest" %}
-{% set version = "2.34.1" %}
+{% set version = "2.34.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: fb3f7b225601b9bd6dfbf439a341f67302b3b7fbb43868a347fc438440d77601
+  sha256: 33e94d1cf3ccecf484c9727bc71cd7ce3972c09781256fcfbaef0793141f5c9b
 
 build:
   number: 0
